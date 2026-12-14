@@ -1,0 +1,29 @@
+{
+  // VS Code / Pylance settings for students.
+  //
+  // They make VS Code CHECK the type hints you write. Without them, Pylance does not check
+  // types, and annotations are decorative: nobody warns you if you get a type wrong.
+
+  // Type checking level.
+  //   "basic"    → catches the most common errors
+  //   "standard" → also checks argument and return types (recommended)
+  //   "strict"   → too strict for an introductory course
+  "python.analysis.typeCheckingMode": "standard",
+
+  // Do not show inferred types next to variables: write the type hints yourself.
+  "python.analysis.inlayHints.variableTypes": false,
+  "python.analysis.inlayHints.functionReturnTypes": false,
+
+  // Import auto-completion: suggests and adds the required `import`s.
+  "python.analysis.autoImportCompletions": true,
+
+  // Check only the files you have open.
+  "python.analysis.diagnosticMode": "openFilesOnly",
+
+  // Editor quality of life.
+  "editor.rulers": [88],              // visual line-length guide
+  "editor.insertSpaces": true,        // spaces, not tabs
+  "editor.tabSize": 4,                // 4 spaces per level (Python standard)
+  "files.trimTrailingWhitespace": true,
+  "files.insertFinalNewline": true
+}
